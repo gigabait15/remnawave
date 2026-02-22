@@ -1,0 +1,10 @@
+.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+*.log
+logs/
+.python-version
+*.md
+tests/
